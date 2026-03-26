@@ -1,0 +1,36 @@
+# Core
+opencv-python>=4.8
+torch>=2.0
+torchvision>=0.15
+ultralytics>=8.0
+
+# Face recognition
+face-recognition>=1.3
+dlib>=19.24
+numpy>=1.24
+scipy>=1.10
+
+# Voice — offline STT + TTS
+vosk>=0.3.45
+sounddevice>=0.4.6
+pyttsx3>=2.90
+TTS>=0.20
+
+# Navigation
+pyroutelib3>=1.2
+gpsd-py3>=0.3
+folium>=0.14
+
+# Emergency
+requests>=2.31
+twilio>=8.0
+
+# API
+fastapi>=0.103
+uvicorn>=0.23
+python-multipart>=0.0.6
+
+# OCR
+pytesseract>=0.3.10
+Pillow>=10.0
+imutils>=0.5.4
