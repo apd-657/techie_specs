@@ -1,13 +1,13 @@
 __pycache__/
 *.pyc
 
-# Models
-models/
+# Ignore models
+techie_specs/models/
 
-# Large data
-data/offline_maps/
-data/test_images/
+# Ignore large data
+techie_specs/data/offline_maps/
+techie_specs/data/test_images/
 
-# OS
+# OS files
 Thumbs.db
 .DS_Store
